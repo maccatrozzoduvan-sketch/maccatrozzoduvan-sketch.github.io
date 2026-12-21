@@ -1,4 +1,4 @@
-import{m as J,b as c,R as M,j as t}from"./react-DTcBuRC2.js";import{c as I,u as Q,X as Y,i as R,B as T,s as ee}from"./index-_VE3Yemy.js";import{P as te}from"./ProductCard-CH0NKun-.js";import{P as se}from"./PageHeader-BtYlyHXf.js";import{e as ae}from"./mockData-BDZekskq.js";import{m as le}from"./proxy-D7zgRHiP.js";/**
+import{m as J,b as c,R as M,j as t}from"./react-DTcBuRC2.js";import{c as I,u as Q,X as Y,i as R,B as T,s as ee}from"./index-DlxEk3jw.js";import{P as te}from"./ProductCard-QSQSAA10.js";import{P as se}from"./PageHeader-BtYlyHXf.js";import{e as ae}from"./mockData-DXJ8CJDN.js";import{m as le}from"./proxy-D7zgRHiP.js";/**
  * @license lucide-react v0.511.0 - ISC
  *
  * This source code is licensed under the ISC license.
