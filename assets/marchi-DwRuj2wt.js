@@ -1,0 +1,1 @@
+const a=[{chiave:"majette",nome:"Majette Venete",di:"Giorgio",instagram:"majette_venete",logo:"/marchi/majette.jpg"},{chiave:"homelab",nome:"home.lab3d",di:"Francesco",instagram:"home.lab3d",logo:"/marchi/homelab.jpg"}],t=e=>`https://www.instagram.com/${e}/`;export{a as M,t as l};
