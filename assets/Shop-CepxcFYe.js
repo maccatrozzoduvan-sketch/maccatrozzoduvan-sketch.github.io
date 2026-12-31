@@ -1,4 +1,4 @@
-import{l as I,b as l,m as D,j as s,L}from"./react-Cv3pPFrM.js";import{P as T}from"./PageHeader-8gOFiRBX.js";import{M as A}from"./Marchi-CXTWTdPv.js";import{D as O}from"./DettaglioProdotto-zxBFvIMJ.js";import{P as B,S as H}from"./SchedaProdotto-CI_PCk31.js";import{c as F,u as U,I as G,M as V,b as q,l as J,a as K,B as Q}from"./index--ufxum6B.js";import{l as W,C as X,i as N}from"./prodotti-D76xpT45.js";import"./arrow-right-eFkttbnA.js";/**
+import{l as I,b as l,m as D,j as s,L}from"./react-Cv3pPFrM.js";import{P as T}from"./PageHeader-8gOFiRBX.js";import{M as A}from"./Marchi-DY6uOCM3.js";import{D as O}from"./DettaglioProdotto-Dwc4FWYz.js";import{P as B,S as H}from"./SchedaProdotto-CyDkKc4g.js";import{c as F,u as U,I as G,M as V,b as q,l as J,a as K,B as Q}from"./index-CJnlV-PL.js";import{l as W,C as X,i as N}from"./prodotti-D76xpT45.js";import"./arrow-right-B2osmBeN.js";/**
  * @license lucide-react v0.511.0 - ISC
  *
  * This source code is licensed under the ISC license.
