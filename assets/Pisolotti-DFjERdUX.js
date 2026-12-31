@@ -1,5 +1,5 @@
 const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/ScimmiaViewer-BGODeODY.js","assets/react-LhrDF-PH.js","assets/three-COirb-NJ.js"])))=>i.map(i=>d[i]);
-import{j as e,b as o,o as j,h as f}from"./react-LhrDF-PH.js";import{P as b}from"./PageHeader-Bx6_lMPG.js";import{c as h,u as m,C as N,h as x,d,w as p,b as y,a as w,S as v}from"./index-Ddhdt4MS.js";import{R as _}from"./Reveal-ByfFs3XM.js";import{R as k}from"./Riparo-BUpHdg7v.js";/**
+import{j as e,b as o,o as j,h as f}from"./react-LhrDF-PH.js";import{P as b}from"./PageHeader-Bx6_lMPG.js";import{c as h,u as m,C as N,h as x,d,w as p,b as y,a as w,S as v}from"./index-Be5xrfqj.js";import{R as _}from"./Reveal-ByfFs3XM.js";import{R as k}from"./Riparo-BUpHdg7v.js";/**
  * @license lucide-react v0.511.0 - ISC
  *
  * This source code is licensed under the ISC license.
